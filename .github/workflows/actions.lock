@@ -7,13 +7,13 @@ workflows:
         - 'actions/attest-build-provenance@v4'
         - 'actions/checkout@v7'
         - 'actions/upload-artifact@v7'
-        - 'kesin11/actions-timeline@v3'
+        - 'kesin11/actions-timeline@v4'
         - 'swatinem/rust-cache@v2'
     '.github/workflows/release.yml':
         - 'actions/attest-build-provenance@v4'
         - 'actions/checkout@v7'
         - 'actions/create-github-app-token@v3'
-        - 'release-drafter/release-drafter@v7'
+        - 'release-drafter/release-drafter@v8'
         - 'rust-lang/crates-io-auth-action@v1'
         - 'swatinem/rust-cache@v2'
 dependencies:
@@ -44,14 +44,14 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'kesin11/actions-timeline@v3':
-        ref: 'v3'
-        commit: 'sha1-460b1f8a750077029ad3589824d371b200e91dcf'
+    'kesin11/actions-timeline@v4':
+        ref: 'v4'
+        commit: 'sha1-d547cc51bd6e8016ac50219eeb29a9eb385a2546'
         owner_id: 1324862
         repo_id: 681708168
-    'release-drafter/release-drafter@v7':
-        ref: 'v7'
-        commit: 'sha1-d1a19e60e81a7e650d00a7de9277f87e439117ea'
+    'release-drafter/release-drafter@v8':
+        ref: 'v8'
+        commit: 'sha1-219950ee989b0cc9e6515de35a006bb6686309b7'
         owner_id: 58292376
         repo_id: 139022359
     'rust-lang/crates-io-auth-action@v1':
